@@ -10,23 +10,13 @@ const sin = new Base("moduleName", "colorScheme path", "moduleName - for the gui
 ```
 ### Adding elements to the GUI
 ```js
-// good code
 const sin = /*...*/
-.addButton({
-    /*...*/
-})
-.addSwitch({
-    /*...*/
-})
-// bad code
-const sin = /*...*/
-sin
-.addButton({
-    /*...*/
-})
-.addSwitch({
-    /*...*/
-})
+    .addButton({
+        /*...*/
+    })
+    .addSwitch({
+        /*...*/
+    })
 ```
 
 ***
