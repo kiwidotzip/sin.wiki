@@ -162,7 +162,7 @@ export default sin.settings
 ```js
 import Config from "config.js file path"
 
-// Use Config() if you did export default () => sin.getSettings(), or Config if you did export default sin.getSettings()
+// Use Config() if you did `export default () => sin.settings`, or Config if you did `export default sin.settings`
 // We'll continue to use Config() in this example code
 
 register("command", () => {
