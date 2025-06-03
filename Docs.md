@@ -152,9 +152,9 @@ const sin = /*...*/
 .setSize(width, height) // optional
 /* ... Other methods ... */
 
-export default () => sin.getSettings()
+export default () => sin.settings
 // OR
-export default sin.getSettings()
+export default sin.settings
 ```
 
 ### Importing the config in other file
@@ -187,7 +187,7 @@ Config().getConfig()
 import Config from "../config"
 import { FeatureManager } from "../../tska/event/FeatureManager"
 
-const FeatManager = new FeatureManager(Config())
+const FeatManager = new FeatureManager(Config().getConfig())
 const example = FeatManager.createFeature("exampleConfigVal")
 
 example
